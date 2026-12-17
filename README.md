@@ -4,7 +4,7 @@ Analysis of 8,807 Netflix titles: ratings, countries, release years and the spli
 
 ![Dashboard](netflix.png)
 
-**Tools:** Python, SQL Server, Power BI
+**Tools:** SQL Server, Power BI
 
 **Portfolio:** https://vaibhavbhimanawar.github.io/#netflix
 
