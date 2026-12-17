@@ -1,18 +1,11 @@
-# Netflix Content Analysis
+# Netflix Content Analysis Dashboard
 
-Cleaning the Netflix titles dataset and answering business questions about its catalogue.
+Analysis of 8,807 Netflix titles: ratings, countries, release years and the split between movies and TV shows.
 
-## Data cleaning
-- Handled foreign characters
-- Removed duplicates
-- Fixed data types
-- Filled in missing values
+![Dashboard](netflix.png)
 
-## Questions explored
-- Which countries produce the most content?
-- How are genres distributed across ratings?
-- How does the catalogue split between movies and TV shows?
+**Tools:** Python, SQL Server, Power BI
 
-**Tools:** Python, SQL Server
+**Portfolio:** https://vaibhavbhimanawar.github.io/#netflix
 
-**Portfolio:** https://vaibhavbhimanawar.github.io/
+**To open the report:** download `Netflix_dashboard.pbix` and open it in Power BI Desktop.
